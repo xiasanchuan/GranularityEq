@@ -1,0 +1,70 @@
+{
+ "host": "gh200",
+ "gpu": "NVIDIA GH200 144G HBM3e",
+ "gurobi": "14.0.0",
+ "threads": 120,
+ "preset": "W12",
+ "g": 1,
+ "kappa": 0.5,
+ "rho": 1.0,
+ "alpha": 1.0,
+ "seed": 0,
+ "value_seed": 777,
+ "local_scale": 0.4,
+ "n_inst": 100,
+ "model_size": {
+  "n_x": 869,
+  "n_y": 1743,
+  "n_packing": 864,
+  "n_constr": 2607
+ },
+ "n_bidders": 869,
+ "max_abs_dW": 3.410605131648481e-13,
+ "winner_mismatches": 0,
+ "gurobi_wall": {
+  "mean": 0.03103539424948394,
+  "median": 0.022284425795078278,
+  "min": 0.016554093919694424,
+  "max": 0.08289789501577616,
+  "total": 3.1035394249483943
+ },
+ "gurobi_runtime": {
+  "mean": 0.030983307361602784,
+  "median": 0.02223348617553711,
+  "min": 0.016505002975463867,
+  "max": 0.08284497261047363,
+  "total": 3.0983307361602783
+ },
+ "crit": [
+  {
+   "instance": 0,
+   "seconds": 15.469978460110724,
+   "solves": 870,
+   "max_abs_dcrit": 2.8421709430404007e-13
+  },
+  {
+   "instance": 1,
+   "seconds": 21.280243563465774,
+   "solves": 870,
+   "max_abs_dcrit": 2.2737367544323206e-13
+  },
+  {
+   "instance": 2,
+   "seconds": 24.58807637169957,
+   "solves": 870,
+   "max_abs_dcrit": 3.410605131648481e-13
+  }
+ ],
+ "gpu_throughput": {
+  "0": {
+   "batch": 65536,
+   "s_per_batch": 8.71488547930494,
+   "inst_per_s": 7520.007021965693
+  },
+  "2": {
+   "batch": 1502,
+   "s_per_batch": 1.1556393545120955,
+   "inst_per_s": 1299.7134392624903
+  }
+ }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+/derived/
+/fresh/
+/code/Granularity_GPU_*/results/

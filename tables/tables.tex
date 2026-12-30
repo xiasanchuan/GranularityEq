@@ -1,0 +1,45 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=8.5in,paperheight=7.6in,hmargin=0.65in,vmargin=0.84in]{geometry}
+\usepackage{amsmath,booktabs,graphicx,xcolor}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\definecolor{ink}{HTML}{173552}
+\definecolor{accent}{HTML}{176969}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Licence granularity and the threshold problem}
+\fancyhead[R]{\small\sffamily\color{ink}Wang and Xia}
+\fancyfoot[L]{\small\sffamily\color{ink}Replication tables}
+\fancyfoot[R]{\small\sffamily\color{ink}\thepage}
+\setlength{\headheight}{14pt}
+\setlength{\headsep}{20pt}
+\setlength{\footskip}{24pt}
+\captionsetup{font=small,labelfont={bf,sf,color=accent},labelsep=period,skip=12pt}
+\renewcommand{\arraystretch}{1.22}
+\newcommand{\pairpage}[3]{
+  {\noindent\color{ink}\sffamily\bfseries\Large #1\par}
+  \vspace{18pt}
+  \input{table_#2.tex}
+  \vspace{36pt}
+  \input{table_#3.tex}
+  \clearpage}
+\renewenvironment{table}[1][]{\par\begingroup\captionsetup{type=table}}{\par\endgroup}
+\renewenvironment{table*}[1][]{\par\begingroup\captionsetup{type=table}}{\par\endgroup}
+\begin{document}
+\expandafter\def\csname r@rem:unravel\endcsname{{1}{1}{}{}{}}
+\pairpage{Welfare and local ownership}{01}{02}
+\pairpage{License size and interference costs}{03}{04}
+\pairpage{Local bids and initial strategies}{05}{06}
+{\noindent\color{ink}\sffamily\bfseries\Large Confirmation sample\par}
+\vspace{14pt}
+\input{table_07.tex}
+\vspace{26pt}
+{\noindent\color{ink}\sffamily\bfseries\Large Supplementary comparison of allocation rules\par}
+\vspace{12pt}
+\renewcommand{\thetable}{S1}
+\input{table_S1.tex}
+\vspace{8pt}
+\noindent\small The aware schedules use 65 value points and 400 bid intervals with linear interpolation. The blind schedules use 129 value points and 2,000 bid intervals, with entry at the first participating type. The differences reflect both the allocation rule and the way bids were fitted. Standard errors measure variation across auctions conditional on those schedules.
+\end{document}

@@ -1,0 +1,20 @@
+\begin{table*}[!t]
+\centering
+\caption{Baseline sweep. Each entry gives $\lambda_{\mathrm{auc}}$, $\lambda_{\mathrm{fb}}$ and their gap, calculated before rounding. Both crossings can lie in the same grid interval.
+When the first best favors single cells throughout the grid ($>0.5$), the last entry gives a lower bound on the difference.}
+\label{tab:wedge}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+economy & $\kappa=0$ & $\kappa=0.25$ & $\kappa=0.5$ & $\kappa=1$\\
+\midrule
+W8 & 0.271 / $>0.5$ / $\ge0.228$ & 0.35 / 0.42 / 0.075 & 0.31 / 0.38 / 0.064 & 0.33 / 0.36 / 0.031\\
+W8, $\alpha=0.75$ & 0.226 / $>0.5$ / $\ge0.273$ & 0.32 / 0.42 / 0.096 & 0.31 / 0.38 / 0.071 & 0.33 / 0.36 / 0.034\\
+W8, $\alpha=1.5$ & 0.340 / $>0.5$ / $\ge0.160$ & 0.36 / 0.42 / 0.056 & 0.32 / 0.38 / 0.055 & 0.34 / 0.36 / 0.026\\
+W8, $\rho=0.5$, map 0 & 0.07 / 0.17 / 0.105 & 0.14 / 0.22 / 0.077 & 0.19 / 0.23 / 0.033 & 0.24 / 0.26 / 0.017\\
+W8, $\rho=0.5$, map 1 & 0.09 / 0.21 / 0.115 & 0.16 / 0.23 / 0.064 & 0.20 / 0.23 / 0.029 & 0.25 / 0.26 / 0.017\\
+W12 & 0.289 / $>0.5$ / $\ge0.211$ & 0.34 / 0.41 / 0.067 & 0.29 / 0.35 / 0.065 & 0.27 / 0.30 / 0.036\\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

@@ -1,0 +1,162 @@
+{
+  "W12_s1_g1_lam0": {
+    "role": "pu3",
+    "c": {
+      "map": "W12",
+      "g": 1,
+      "lam": 0.0,
+      "seed": 1,
+      "k": 0.0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "confirm": 131072,
+      "batch": 4096,
+      "method": "r2_baseline"
+    }
+  },
+  "W12_s1_g2_lam0.3": {
+    "role": "pu1",
+    "c": {
+      "map": "W12",
+      "g": 2,
+      "lam": 0.3,
+      "seed": 1,
+      "k": 0.0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "confirm": 131072,
+      "batch": 4096,
+      "method": "strip_envelope"
+    }
+  },
+  "W12_s1_g2_lam0.25": {
+    "role": "pu1",
+    "c": {
+      "map": "W12",
+      "g": 2,
+      "lam": 0.25,
+      "seed": 1,
+      "k": 0.0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "confirm": 131072,
+      "batch": 4096,
+      "method": "strip_envelope"
+    }
+  },
+  "W12_s1_g2_lam0.35": {
+    "role": "pu1",
+    "c": {
+      "map": "W12",
+      "g": 2,
+      "lam": 0.35,
+      "seed": 1,
+      "k": 0.0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "confirm": 131072,
+      "batch": 4096,
+      "method": "strip_envelope"
+    }
+  },
+  "W12_s2_g1_lam0": {
+    "role": "pu3",
+    "c": {
+      "map": "W12",
+      "g": 1,
+      "lam": 0.0,
+      "seed": 2,
+      "k": 0.0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "confirm": 131072,
+      "batch": 4096,
+      "method": "r2_baseline"
+    }
+  },
+  "W12_s2_g2_lam0.3": {
+    "role": "pu1",
+    "c": {
+      "map": "W12",
+      "g": 2,
+      "lam": 0.3,
+      "seed": 2,
+      "k": 0.0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "confirm": 131072,
+      "batch": 4096,
+      "method": "strip_envelope"
+    }
+  },
+  "W12_s2_g2_lam0.25": {
+    "role": "pu1",
+    "c": {
+      "map": "W12",
+      "g": 2,
+      "lam": 0.25,
+      "seed": 2,
+      "k": 0.0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "confirm": 131072,
+      "batch": 4096,
+      "method": "strip_envelope"
+    }
+  },
+  "W12_s2_g2_lam0.35": {
+    "role": "pu1",
+    "c": {
+      "map": "W12",
+      "g": 2,
+      "lam": 0.35,
+      "seed": 2,
+      "k": 0.0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "confirm": 131072,
+      "batch": 4096,
+      "method": "strip_envelope"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Analysis on CPython 3.13.2
+numpy==2.2.4
+scipy==1.15.2
+matplotlib==3.11.2

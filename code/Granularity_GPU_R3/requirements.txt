@@ -1,0 +1,4 @@
+# Use the existing CUDA-enabled PyTorch installation on PU1 / PU3.
+numpy>=2.0
+scipy>=1.12
+torch>=2.5

@@ -1,0 +1,70 @@
+{
+ "host": "pu1",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "gurobi": "14.0.0",
+ "threads": 120,
+ "preset": "W12",
+ "g": 1,
+ "kappa": 0.5,
+ "rho": 1.0,
+ "alpha": 1.0,
+ "seed": 0,
+ "value_seed": 777,
+ "local_scale": 1.0,
+ "n_inst": 100,
+ "model_size": {
+  "n_x": 869,
+  "n_y": 1743,
+  "n_packing": 864,
+  "n_constr": 2607
+ },
+ "n_bidders": 869,
+ "max_abs_dW": 9.094947017729282e-13,
+ "winner_mismatches": 0,
+ "gurobi_wall": {
+  "mean": 0.05792212881147862,
+  "median": 0.06626858445815742,
+  "min": 0.020683899987488985,
+  "max": 0.13323130505159497,
+  "total": 5.7922128811478615
+ },
+ "gurobi_runtime": {
+  "mean": 0.057871572971343994,
+  "median": 0.06621897220611572,
+  "min": 0.020640850067138672,
+  "max": 0.13318896293640137,
+  "total": 5.787157297134399
+ },
+ "crit": [
+  {
+   "instance": 0,
+   "seconds": 51.34742557583377,
+   "solves": 870,
+   "max_abs_dcrit": 3.410605131648481e-13
+  },
+  {
+   "instance": 1,
+   "seconds": 91.82858639396727,
+   "solves": 870,
+   "max_abs_dcrit": 3.410605131648481e-13
+  },
+  {
+   "instance": 2,
+   "seconds": 37.974593973718584,
+   "solves": 870,
+   "max_abs_dcrit": 9.094947017729282e-13
+  }
+ ],
+ "gpu_throughput": {
+  "0": {
+   "batch": 43667,
+   "s_per_batch": 9.09162499406375,
+   "inst_per_s": 4802.9917675346005
+  },
+  "2": {
+   "batch": 999,
+   "s_per_batch": 0.8819782816960166,
+   "inst_per_s": 1132.6809522780475
+  }
+ }
+}

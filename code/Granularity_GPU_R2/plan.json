@@ -1,0 +1,401 @@
+{
+  "W12_g1_lam0_refit": {
+    "role": "core",
+    "c": {
+      "map": "W12",
+      "g": 1,
+      "lam": 0,
+      "k": 0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": null,
+    "digest": null
+  },
+  "W12_g1_lam0_old": {
+    "role": "core",
+    "c": {
+      "map": "W12",
+      "g": 1,
+      "lam": 0,
+      "k": 0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": "prior/W12/g1_k0_s0.npz",
+    "digest": "801855e04e233300876622178de3535e0e598055ca1ee674e16491dcda2d2ab0"
+  },
+  "W12_g2_lam0.3_refit": {
+    "role": "core",
+    "c": {
+      "map": "W12",
+      "g": 2,
+      "lam": 0.3,
+      "k": 0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": null,
+    "digest": null
+  },
+  "W12_g2_lam0.3_old": {
+    "role": "core",
+    "c": {
+      "map": "W12",
+      "g": 2,
+      "lam": 0.3,
+      "k": 0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": "prior/W12/g2_k0_s0_lam0.3.npz",
+    "digest": "f60d6b85927e7527deef7d0b2ad30c148d560cbb85b7c540e021fcebd62a9c2d"
+  },
+  "W12_g2_lam0.25_refit": {
+    "role": "core",
+    "c": {
+      "map": "W12",
+      "g": 2,
+      "lam": 0.25,
+      "k": 0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": null,
+    "digest": null
+  },
+  "W12_g2_lam0.25_old": {
+    "role": "core",
+    "c": {
+      "map": "W12",
+      "g": 2,
+      "lam": 0.25,
+      "k": 0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": "prior/W12/g2_k0_s0_lam0.25.npz",
+    "digest": "9a696e17884edbccfc56eab12d503ea492e7e9f23ea3f4ae64617a86652c9b1a"
+  },
+  "W12_g2_lam0.35_refit": {
+    "role": "core",
+    "c": {
+      "map": "W12",
+      "g": 2,
+      "lam": 0.35,
+      "k": 0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": null,
+    "digest": null
+  },
+  "W12_g2_lam0.35_old": {
+    "role": "core",
+    "c": {
+      "map": "W12",
+      "g": 2,
+      "lam": 0.35,
+      "k": 0,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": "prior/W12/g2_k0_s0_lam0.35.npz",
+    "digest": "757c6b59864cc7179c64ba07ee50ed2202c2c0e2a8153b1da09bad60583eadeb"
+  },
+  "W12_k0.5_old": {
+    "role": "audit",
+    "c": {
+      "map": "W12",
+      "g": 1,
+      "lam": 0,
+      "k": 0.5,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": "prior/W12/g1_k0.5_s0.npz",
+    "digest": "d3b20230d032a9393158660a67c17d042a87e957adc2225f1c0dd9770c3cd2f7"
+  },
+  "W12_k0.5_blind_refit": {
+    "role": "blind",
+    "c": {
+      "map": "W12",
+      "g": 1,
+      "lam": 0,
+      "k": 0.5,
+      "blind": true,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": null,
+    "digest": null
+  },
+  "W12_k1_old": {
+    "role": "audit",
+    "c": {
+      "map": "W12",
+      "g": 1,
+      "lam": 0,
+      "k": 1,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": "prior/W12/g1_k1_s0.npz",
+    "digest": "3f8944701cf21d59013fa21ec3fcd5040c81b705efb3b08218676d3182e107d5"
+  },
+  "W12_k1_blind_refit": {
+    "role": "blind",
+    "c": {
+      "map": "W12",
+      "g": 1,
+      "lam": 0,
+      "k": 1,
+      "blind": true,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": null,
+    "digest": null
+  },
+  "W12_k0.25_old": {
+    "role": "audit",
+    "c": {
+      "map": "W12",
+      "g": 1,
+      "lam": 0,
+      "k": 0.25,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": "prior/W12/g1_k0.25_s0.npz",
+    "digest": "d7094f5761185392aede9fab40354994d81ff2c3d682a4152effea70f03963dd"
+  },
+  "W8_k0.5_old": {
+    "role": "audit",
+    "c": {
+      "map": "W8",
+      "g": 1,
+      "lam": 0,
+      "k": 0.5,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 131072,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": "prior/W8_lam/g1_k0.5_s0.npz",
+    "digest": "287ad86129925c75326c724d0651f572b9fdfde2067b99cba3a71f7172a9ba14"
+  },
+  "W8_k0.5_blind_refit": {
+    "role": "blind",
+    "c": {
+      "map": "W8",
+      "g": 1,
+      "lam": 0,
+      "k": 0.5,
+      "blind": true,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 131072,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": null,
+    "digest": null
+  },
+  "W8_k1_old": {
+    "role": "audit",
+    "c": {
+      "map": "W8",
+      "g": 1,
+      "lam": 0,
+      "k": 1,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 131072,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": "prior/W8_lam/g1_k1_s0.npz",
+    "digest": "1495117bec48645ff185473daf5a7c7a03f556b245ad89666d42b4912cb38473"
+  },
+  "W8_k1_blind_refit": {
+    "role": "blind",
+    "c": {
+      "map": "W8",
+      "g": 1,
+      "lam": 0,
+      "k": 1,
+      "blind": true,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 131072,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": null,
+    "digest": null
+  },
+  "W8_k0.25_old": {
+    "role": "audit",
+    "c": {
+      "map": "W8",
+      "g": 1,
+      "lam": 0,
+      "k": 0.25,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 131072,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": true
+    },
+    "old": "prior/W8_lam/g1_k0.25_s0.npz",
+    "digest": "a84a5d652256c14ab9b8321666e24102eec79888f298344548a80b8eb188e8f6"
+  },
+  "W12_k0.5_noLL_old": {
+    "role": "audit",
+    "c": {
+      "map": "W12",
+      "g": 1,
+      "lam": 0,
+      "k": 0.5,
+      "blind": false,
+      "bins": 2000,
+      "nv": 129,
+      "samples": 65536,
+      "iters": 100,
+      "fit": 65536,
+      "eval": 131072,
+      "batch": 4096,
+      "seed": 0,
+      "local_local": false
+    },
+    "old": "prior/W12/g1_k0.5_s0_noLL.npz",
+    "digest": "60c174123a6d3057d113b5dfdfbb32d9e9d136c7149356a07c47f13150b2230b"
+  }
+}
